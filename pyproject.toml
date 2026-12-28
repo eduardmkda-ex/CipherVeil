@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "CipherVeil"
+version = "0.1.0"
+description = "CipherVeil: esteganografía LSB para imágenes y audio sin pérdida."
+requires-python = ">=3.10"
+dependencies = [
+    "Pillow>=10",
+    "cryptography>=42",
+]
+
+[tool.setuptools]
+packages = ["formatos"]
+py-modules = [
+    "cifrado_lsb",
+    "dispersion_lsb",
+    "gui_lsb",
+    "herramienta_lsb",
+]

@@ -1,0 +1,38 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.pyright/
+
+# Virtual environments and build artifacts
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Coverage and test output
+.coverage
+.coverage.*
+htmlcov/
+
+# Manual tests and generated output
+/pruebas_manuales/
+/salidas/
+/salida/
+/salida.*
+/salida_*/
+/tmp/
+/temp/
+*_oculto.*
+contenido_oculto.*
+/recuperado*
+*.tmp
+*.temp
+*.part
+
+# Operating system files
+.DS_Store
+Thumbs.db

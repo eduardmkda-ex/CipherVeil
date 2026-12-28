@@ -1,5 +1,7 @@
 # CipherVeil
 
+![Tests](https://github.com/eduardmkda-ex/CipherVeil/actions/workflows/tests.yml/badge.svg)
+
 CipherVeil oculta texto y archivos mediante esteganografía LSB. Ofrece cifrado
 AES-256-GCM, dispersión de bits, compresión zlib opcional y una interfaz gráfica
 oscura. Admite portadores **PNG, BMP y WAV PCM**; **JPEG no es compatible**.
